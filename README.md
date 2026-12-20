@@ -4,7 +4,7 @@ An interactive **Tableau** analytics project examining customer attrition driver
 
 ---
 
-## 📌 Key Findings from the Visuals
+## 📌 Key Findings
 
 * **Headline Metrics:** **64,374** total customers, **47.37%** overall churn rate, and **$15,836,117** (~$15.8M) in revenue at risk[cite: 10].
 * **Support Call Spike:** Churn stays between **22.9% and 24.8%** for **0–3** support calls, rises to **31.8%** at **4** support calls, and jumps sharply above **60%** from **5 to 10** support calls (peaking at **61.8%** at 7 calls, with **60.5%–61.0%** across 5, 6, 8, 9, and 10 calls)[cite: 10].
